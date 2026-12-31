@@ -1,0 +1,10 @@
+[
+ {"id":"knight-vs-ninja","title":"Knight vs Ninja","file":"knight-vs-ninja.mp4","completed":"2026-12-28","colours":["#5b6f9e","#e8405c"],"thumb_at":38.0,"youtube":"https://www.youtube.com/shorts/FL9nLMZSJi0"},
+ {"id":"ninja-vs-pirate","title":"Ninja vs Pirate","file":"ninja-vs-pirate.mp4","completed":"2026-12-28","colours":["#e8405c","#2f6fb5"],"thumb_at":35.0,"youtube":"https://www.youtube.com/shorts/GLRpiODMN4Q"},
+ {"id":"viking-vs-gladiator","title":"Viking vs Gladiator","file":"viking-vs-gladiator.mp4","completed":"2026-12-28","colours":["#2f6fb5","#d9472f"],"thumb_at":36.0,"youtube":"https://www.youtube.com/shorts/gdAg_udHNZU"},
+ {"id":"cowboy-vs-samurai","title":"Cowboy vs Samurai","file":"cowboy-vs-samurai.mp4","completed":"2026-12-28","colours":["#e08c1b","#6a3fb0"],"thumb_at":30.0,"youtube":"https://www.youtube.com/shorts/LjNGPXvAoyk"},
+ {"id":"boxer-vs-sumo","title":"Boxer vs Sumo","file":"boxer-vs-sumo.mp4","completed":"2026-12-28","colours":["#ff3d5a","#2f80c4"],"thumb_at":30.0,"youtube":"https://www.youtube.com/shorts/aE_ImuQy8ro"},
+ {"id":"caveman-vs-robot","title":"Caveman vs Robot","file":"caveman-vs-robot.mp4","completed":"2026-12-28","colours":["#b8702f","#3f8f8a"],"thumb_at":30.0,"youtube":null},
+ {"id":"gran-vs-reaper","title":"Gran vs the Grim Reaper","file":"Gran_vs_Reaper_YouTube.mp4","completed":"2026-12-29","colours":["#e0567a","#3a3966"],"thumb_at":2.6,"youtube":"https://www.youtube.com/shorts/snHCNHhyPLM"},
+ {"id":"dracula-vs-dentist","title":"Dracula vs a Dentist","file":"Dracula_vs_Dentist_YouTube.mp4","completed":"2026-12-29","colours":["#6b1f3d","#1f9a94"],"thumb_at":0.8,"youtube":"https://www.youtube.com/shorts/r1DLw8DxUKs"}
+]
